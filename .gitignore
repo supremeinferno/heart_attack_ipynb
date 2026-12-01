@@ -1,0 +1,17 @@
+# macOS
+.DS_Store
+
+# Node / Vite (reinstalled from package-lock.json on every build)
+node_modules/
+dist/
+.vercel/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
